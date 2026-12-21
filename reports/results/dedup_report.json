@@ -1,0 +1,13 @@
+{
+  "avant": 652630,
+  "doublons_inter_jours": 3042,
+  "lignes_contradictoires": 5072,
+  "apres": 644516,
+  "contradictions_par_label": {
+    "Benign": 2524,
+    "Infilteration": 2523,
+    "DoS attacks-SlowHTTPTest": 12,
+    "FTP-BruteForce": 12,
+    "Brute Force -Web": 1
+  }
+}

@@ -1,0 +1,15 @@
+label,raw,nan_inf,duplicates,clean
+Benign,6112151,35006,727996,5349149
+DDOS attack-HOIC,686012,0,487151,198861
+DoS attacks-Hulk,461912,0,316713,145199
+Bot,286191,0,141656,144535
+FTP-BruteForce,193360,6,193301,53
+SSH-Bruteforce,187589,0,93541,94048
+Infilteration,161934,1295,16687,143952
+DoS attacks-SlowHTTPTest,139890,0,139835,55
+DoS attacks-GoldenEye,41508,0,102,41406
+DoS attacks-Slowloris,10990,0,1082,9908
+DDOS attack-LOIC-UDP,1730,0,0,1730
+Brute Force -Web,611,0,41,570
+Brute Force -XSS,230,0,1,229
+SQL Injection,87,0,2,85

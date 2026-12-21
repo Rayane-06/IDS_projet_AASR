@@ -1,0 +1,33 @@
+{
+  "overlap_train_test": 0,
+  "permutation_f1_macro": 0.10164027444429809,
+  "sans_infiltration": {
+    "f1_macro": 0.9706138338700846,
+    "fpr": 0.00042144894146074204,
+    "recall_Benign": 0.9995785510585392,
+    "recall_DoS": 0.9992217898832685,
+    "recall_DDoS": 1.0,
+    "recall_BruteForce": 0.9992507492507493,
+    "recall_WebAttack": 0.7558139534883721,
+    "recall_Bot": 0.998375,
+    "recall_Infiltration": 0.0
+  },
+  "cross_day_train_days": [
+    "Friday-02-03-2018",
+    "Friday-16-02-2018",
+    "Thursday-15-02-2018",
+    "Thursday-22-02-2018",
+    "Wednesday-14-02-2018",
+    "Wednesday-21-02-2018",
+    "Wednesday-28-02-2018"
+  ],
+  "cross_day_test_days": [
+    "Friday-23-02-2018",
+    "Thursday-01-03-2018"
+  ],
+  "cross_day_test_counts": {
+    "Benign": 78378,
+    "Infiltration": 38752,
+    "WebAttack": 540
+  }
+}
